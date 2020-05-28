@@ -1,5 +1,3 @@
-## Windows
-
 #### Make
 Make is included in the [GNUWin32](http://gnuwin32.sourceforge.net/packages/make.htm) package of tools. Download the Setup program for an installer. 
 
