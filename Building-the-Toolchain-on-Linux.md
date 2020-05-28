@@ -1,5 +1,3 @@
-## Linux
-
 #### Make
 On most Linux systems make is installed by default. However, if it is not already on your machine, here are instructions for installing on Debian/Ubuntu.
 
