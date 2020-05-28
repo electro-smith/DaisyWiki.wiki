@@ -1,5 +1,3 @@
-## Mac
-
 #### Make
 If you have Xcode installed, there is a chance that Make already exists on your system. You can test this by opening Terminal and typing `make`.
 
