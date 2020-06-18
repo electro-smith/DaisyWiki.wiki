@@ -8,8 +8,6 @@ If you want to jump straight into flashing examples and making some sound, you c
 
 Otherwise, if you're interested in writing some code, follow our [Getting Started Wiki page.](https://github.com/electro-smith/DaisyWiki/wiki/1.-Getting-Started) If you plan on using Arduino, follow the [Getting Started Arduino edition.](https://github.com/electro-smith/DaisyWiki/wiki/1a.-Getting-Started-(Arduino-Edition))
 
-Our Getting Started guides will walk you through the process of installing the toolchain and flashing your first Daisy program!
-
 # Firmware Development
 
 Our Daisy code libraries are live on GitHub and ready to help you build projects quickly. The libraries consist of the following:
