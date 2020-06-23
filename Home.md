@@ -2,7 +2,7 @@
 
 This Wiki page will walk you through the process of getting started with the Daisy and your next steps after completing this tutorial. 
 
-[1. Upload an Example Program]()
+[1. Upload an Example Program](upload-an-example-program)
 
 [2. Make Some Sound]()
 
