@@ -6,7 +6,7 @@ If you want to jump straight into flashing examples and making some sound, you c
 
 **Note**: You must be using Google Chrome as your browser. Instructions are on the page. 
 
-Otherwise, if you're interested in writing some code, follow our [Getting Started Wiki page](https://github.com/electro-smith/DaisyWiki/wiki/1.-Getting-Started) to set up your dev environment. If you plan on using Arduino, follow the [Getting Started Arduino edition.](https://github.com/electro-smith/DaisyWiki/wiki/1a.-Getting-Started-(Arduino-Edition))
+If you're interested in writing your own code, [follow this guide](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) for setting up your development environment. If you plan on using Arduino, follow the [Getting Started Arduino edition.](https://github.com/electro-smith/DaisyWiki/wiki/1a.-Getting-Started-(Arduino-Edition))
 
 # Firmware Development
 
