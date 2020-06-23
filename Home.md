@@ -2,11 +2,11 @@
 
 This Wiki page will walk you through the process of getting started with the Daisy and your next steps after completing this tutorial. 
 
-[1. Upload an Example Program](upload-an-example-program)
+[1. Upload an Example Program](#1-upload-an-example-program)
 
-[2. Make Some Sound]()
+[2. Make Some Sound](#2-make-some-sound)
 
-[3. Next Steps]()
+[3. Next Steps](#3-next-steps)
 
 ## 1. Upload an Example Program
 First we're going to upload an example program to your Daisy hardware using our [Web Programmer](https://electro-smith.github.io/Programmer/) tool. 
