@@ -34,18 +34,12 @@ If you are interested in designing your own Guitar Pedals, Eurorack modules, etc
 
 If you plan on designing your own PCB with the Daisy, you can find an EAGLE part in our [Electrosmith EAGLE Library.](https://www.electro-smith.com/eagle-library)
 
-# Connect with the Community
+# Community and Support
 
-- Learn, share, and discuss in the [Daisy forum](https://forum.electro-smith.com/)
-- Join the Slack workspace - shoot us an email at hello(at)electro-smith(dot)com to receive an invitation
-- Help improve the forum by [submitting feedback here](https://forum.electro-smith.com/c/site-feedback/2)
+Here are some ways to get support and connect with other users and developers:
 
-# Support
+- Join the [Daisy Forum](https://forum.electro-smith.com/)
 
-Please bear in mind we are actively working on the entire Daisy ecosystem. Check back often as things are being added all the time. And if you experience any documentation that is tough to understand, or functionality that is missing or working incorrectly, please let us know!
+- Make a [GitHub Issue](https://github.com/electro-smith/DaisySP/issues) 
 
-Here are ways to get support and provide feedback:
-
-- Check to see if there is an existing topic in our [Daisy Forum](https://forum.electro-smith.com/) which addresses your issue. If there isn't one already, feel free to make one! 
-
-- Make an issue on one [our GitHub repos](https://github.com/electro-smith) which best corresponds to your question
+- Join the [Daisy Slack Workspace](https://es-daisy.slack.com/#/) - shoot us an email at hello(at)electro-smith(dot)com to receive an invitation
