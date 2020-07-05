@@ -20,7 +20,7 @@ In order to use this tool you will need the following:
 
 - In a Chrome browser window, navigate to the [Electrosmith Web Programmer](https://electro-smith.github.io/Programmer/)
 
-- Once there, connect the [Daisy Seed](https://www.electro-smith.com/daisy/daisy) development board to your computer using a micro USB cable
+- Once there, connect the [Daisy Seed](https://www.electro-smith.com/daisy/daisy) development board to your computer using a micro USB cable. (If you are using Windows you may have to reset your USB driver before proceeding. See our [Zadig wiki page](https://github.com/electro-smith/DaisyWiki/wiki/Using-Zadig-to-Reset-USB-Driver-(Windows-Only)) for full instructions.)
 
 - Put your Daisy into flashable mode by holding down the BOOT button, and pressing the RESET button. Once you release the RESET button you can let go of the BOOT button (You'll know you performed the button combo correctly if the USER LED on your Daisy stops flashing)
 
