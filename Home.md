@@ -1,6 +1,10 @@
 ## Welcome to the Daisy Ecosystem! 
 
-This will walk you through the process of getting started with the Daisy and your next steps after completing this tutorial. 
+This will walk you through the process of getting started with the Daisy.
+
+If you plan on using Arduino, check out [Getting Started in Arduino.](https://github.com/electro-smith/DaisyWiki/wiki/1a.-Getting-Started-(Arduino-Edition)) 
+
+### Steps
 
 [1. Upload an Example Program](#1-upload-an-example-program)
 
@@ -64,9 +68,7 @@ There you will find the complete usage, a code snippet, and in the case of Seed 
 
 - [DaisyExamples](https://github.com/electro-smith/DaisyExamples) is home to all of our example programs and circuits for the Daisy platform and associated hardware
 
-- [ArduinoAudio](https://github.com/electro-smith/ArduinoAudio) is an Arduino library for the Daisy platform and provides access to the audio callback, codec configuration, and more
-
-- [ArduinoDaisySP](https://github.com/electro-smith/ArduinoDaisySP) is a wrapper for our DaisySP DSP library
+- [DaisyDuino](https://github.com/electro-smith/DaisyDuino) is an Arduino library for the Daisy platform and provides a configurable audio callback, DSP library, and board support for Daisy hardware
 
 - [Web Programmer](https://electro-smith.github.io/Programmer/) is an online tool capable of flashing precompiled binaries to your Daisy device using a graphical interface. You can browse our available programs, or upload your own
 
