@@ -18,7 +18,7 @@ First we're going to upload an example program to your Daisy hardware using our 
 In order to use this tool you will need the following:
 - [Google Chrome](https://www.google.com/chrome/?brand=CHBD&gclid=EAIaIQobChMIg8r2_d6W6gIVZRh9Ch1QQwC0EAAYASAAEgLw_vD_BwE&gclsrc=aw.ds) web browser (version 61 or newer)
 - [Daisy Hardware](https://www.electro-smith.com/daisy/)
-- Micro USB Cable
+- [Micro USB Cable](https://www.electro-smith.com/daisy/micro-usb-cable)
 
 **Here are the steps for uploading a program to the Daisy:**
 
