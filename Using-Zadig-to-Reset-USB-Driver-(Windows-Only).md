@@ -10,8 +10,8 @@ You can use the free program Zadig to accomplish this process.
 
 ![](https://github.com/electro-smith/DaisyWiki/blob/master/resources/Zadig_Screenshot_1.png)
 
-In the drop down menu inside the main window, select "DFU in FS mode," followed by selecting WinUSB in the target driver box. 
+- In the drop down menu inside the main window, select "DFU in FS mode," followed by selecting WinUSB in the target driver box. 
 
 ![](https://github.com/electro-smith/DaisyWiki/blob/master/resources/Zadig_Screenshot_2.png)
 
-Click "Replace Driver." Zadig will update to the appropriate driver to flash Daisy.
+- Click "Replace Driver." Zadig will update to the appropriate driver to flash Daisy.
