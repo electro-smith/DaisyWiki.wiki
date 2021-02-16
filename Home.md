@@ -80,7 +80,7 @@ There you will find the complete usage, a code snippet, and in the case of Seed 
 
 - Check out our [Hardware GitHub repo](https://github.com/electro-smith/Hardware) for the Daisy Seed schematic, as well as reference designs for Eurorack modules, Guitar pedals, and our evaluation platforms. For each evaluation platform (Pod, Patch, Petal, Field) you will find a schematic PDF and EAGLE file located within the GitHub repo.
 
-- If you plan on designing your own PCB for the Daisy, you can find an EAGLE part in our [Electrosmith EAGLE Library](https://www.electro-smith.com/eagle-library)
+- If you plan on designing your own PCB for the Daisy, you can find the EAGLE part in our [Electrosmith EAGLE Library](https://www.electro-smith.com/eagle-library)
 
 ### Community and Support
 
