@@ -34,6 +34,9 @@ unzip FirmwareSender-mac.zip && xattr -d com.apple.quarantine FirmwareSender
 mv FirmwareSender ./OwlProgram/Tools/FirmwareSender
 ```
 
+You may got following error and this is fine:
+`xattr: FirmwareSender: No such xattr: com.apple.quarantine`
+
 7. Before uploading patches you need to set couple of environment variables:
 ```
 export TOOLROOT="/usr/local/bin/"
