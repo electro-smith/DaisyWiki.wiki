@@ -64,11 +64,15 @@ There you will find the complete usage, a code snippet, and in the case of Seed 
 
 - [DaisySP](https://github.com/electro-smith/DaisySP) is a DSP library specifically tailored for the Daisy environment. Browse the [reference documentation](https://electro-smith.github.io/DaisySP/index.html).
 
-- [libDaisy ](https://github.com/electro-smith/libDaisy) is a hardware abstraction library which provides easy access to things such as ADC reads, GPIO, MIDI drivers, and more. Browse the [reference documentation here](https://github.com/electro-smith/libDaisy/blob/master/doc/libdaisy_reference.pdf)
+- [libDaisy](https://github.com/electro-smith/libDaisy) is a hardware abstraction library which provides easy access to things such as ADC reads, GPIO, MIDI drivers, and more. Browse the [reference documentation here](https://github.com/electro-smith/libDaisy/blob/master/doc/libdaisy_reference.pdf)
 
 - [DaisyExamples](https://github.com/electro-smith/DaisyExamples) is home to all of our example programs and circuits for the Daisy platform and associated hardware
 
 - [DaisyDuino](https://github.com/electro-smith/DaisyDuino) is an Arduino library for the Daisy platform and provides a configurable audio callback, DSP library, and board support for Daisy hardware
+
+- [pd2dsy](https://github.com/electro-smith/pd2dsy) is a utility for converting Vanilla Pure Data patches to firmware that can run on the Daisy.
+
+- [Oopsy](https://github.com/electro-smith/DaisyWiki/wiki/1e.-Getting-Started-With-Oopsy-(Gen~-Integration)) is a Max package that allows for exporting and running gen~ patches on the Daisy.
 
 - [Web Programmer](https://electro-smith.github.io/Programmer/) is an online tool capable of flashing precompiled binaries to your Daisy device using a graphical interface. You can browse our available programs, or upload your own
 
