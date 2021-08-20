@@ -1,5 +1,7 @@
 This tutorial will guide you through creating a new C++ project within the DaisyExamples folder.
 
+Follow along with the [video guide](https://www.youtube.com/watch?v=uJ_pw5RYCm4)!
+
 ## Steps
 - [Set Up Your Development Environment](#1-Set-Up-Your-Development-Environment)
 - [Install python3](#2-Install-python3)
