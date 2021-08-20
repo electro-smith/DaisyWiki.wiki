@@ -1,4 +1,4 @@
-This tutorial will guide you through creating a new project within the DaisyExamples folder.
+This tutorial will guide you through creating a new C++ project within the DaisyExamples folder.
 
 ## Steps
 - [Set Up Your Development Environment](#1-Set-Up-Your-Development-Environment)
