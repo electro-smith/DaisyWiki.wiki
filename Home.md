@@ -8,19 +8,17 @@ If you plan on using Arduino, check out [Getting Started in Arduino.](https://gi
 
 [1. Upload an Example Program](#1-upload-an-example-program)
 
-[2. Make Some Sound](#2-make-some-sound)
-
-[3. Next Steps](#3-next-steps)
+[2. Next Steps](#2-next-steps)
 
 ## 1. Upload an Example Program
-First we're going to upload an example program to your Daisy hardware using our [Web Programmer](https://electro-smith.github.io/Programmer/) tool. 
+First we're going to upload the Blink example to your Daisy hardware using our [Web Programmer](https://electro-smith.github.io/Programmer/) tool. 
 
 In order to use this tool you will need the following:
 - [Google Chrome](https://www.google.com/chrome/?brand=CHBD&gclid=EAIaIQobChMIg8r2_d6W6gIVZRh9Ch1QQwC0EAAYASAAEgLw_vD_BwE&gclsrc=aw.ds) web browser (version 61 or newer)
 - [Daisy Hardware](https://www.electro-smith.com/daisy/)
 - [Micro USB Cable](https://www.electro-smith.com/daisy/micro-usb-cable)
 
-**Here are the steps for uploading a program to the Daisy:**
+**Here are the steps for uploading Blink to the Daisy:**
 
 - In a Chrome browser window, navigate to the [Electrosmith Web Programmer](https://electro-smith.github.io/Programmer/)
 
@@ -32,11 +30,7 @@ In order to use this tool you will need the following:
 
 - In the dialog box that opens, select "DFU in FS Mode" and then click "Connect"
 
-- Use the "Platform" dropdown to choose the Daisy hardware that you will be using. For the bare Daisy development board, select "seed"
-
-- You can now browse the available examples for your chosen device using the "Example" dropdown
-
-- Once an example program is selected, click "Program" on the right hand side of the screen to upload the program to your Daisy
+- Press the Flash Blink! button.
 
 Upon a successful flash you should see the following output:
 ```` 
@@ -47,16 +41,11 @@ Manifesting new firmware
 Done!
 ````
 
-The uploaded program will now be running on your Daisy!
+The onboard LED on your Daisy Seed should now be blinking!
 
-## 2. Make Some Sound
-The function of your example program will vary based on your chosen hardware platform but the description in the web programmer will document its basic usage.
- 
-To dive further with the example program, navigate to the example's folder in the [DaisyExamples GitHub repo.](https://github.com/electro-smith/DaisyExamples)
+<img width=50% src="https://raw.githubusercontent.com/electro-smith/DaisyWiki/master/resources/seed_blink.gif">
 
-There you will find the complete usage, a code snippet, and in the case of Seed examples, a breadboard diagram and schematic for the accompanying circuit. 
-
-## 3. Next Steps
+## 2. Next Steps
 
 ### Firmware Development
 
