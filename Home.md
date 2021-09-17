@@ -30,7 +30,7 @@ In order to use this tool you will need the following:
 
 - In the dialog box that opens, select "DFU in FS Mode" and then click "Connect"
 
-- Press the Flash Blink! button.
+- Press the "Flash Blink!" button.
 
 Upon a successful flash you should see the following output:
 ```` 
