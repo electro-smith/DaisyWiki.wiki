@@ -23,7 +23,7 @@ In order to compile programs and flash them to the Daisy, you'll need to set up 
 
 Setting up Oopsy is a breeze! Just navigate to Oopsy's [latest release](https://github.com/electro-smith/oopsy/releases/latest) and download the `oopsy.zip` file. You'll have to scroll to the bottom of the page to find it. 
 
-<img width="75%" src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/oopsy_download_small.png">
+<img width="75%" src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/oopsy_tut_releases.png">
 
 Don't worry about the exact version -- as long as it's the most recent, you'll be good to go. Finally, extract the zip's contents into Max's `Packages` folder.
 
@@ -47,7 +47,7 @@ To actually flash the patcher to the Daisy:
 
 - Set the board target of the Oopsy object to `patch_sm`.
 
-<img src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/patch_sm_selection.png">
+<img src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/oopsy_tut_dropdown.png">
 
 - Save the patcher or press the Oopsy object's button.
 
@@ -61,4 +61,4 @@ You can find [more details about Oopsy here](https://github.com/electro-smith/oo
 
 If you're having trouble with the Patch SM, you might find a solution at our [main troubleshooting page](https://github.com/electro-smith/DaisyWiki/wiki/7.-Troubleshooting), and in particular at the [Oopsy section](https://github.com/electro-smith/DaisyWiki/wiki/7.-Troubleshooting#Oopsy). You can get a bit more information from the Oopsy object by deactivating quiet mode (by pressing the quiet button so it's no longer illuminated) and opening up the Max console.
 
-<img src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/max_console.png">
+<img src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/oopsy_tut_max_console.png">
