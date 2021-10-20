@@ -21,7 +21,7 @@ In order to compile programs and flash them to the Daisy, you'll need to set up 
 
 ## Set up Oopsy
 
-Setting up Oopsy is a breeze! Just navigate to Oopsy's [latest release](https://github.com/electro-smith/oopsy/releases/latest) and download the `oopsy.zip` file. You'll have to scroll to the bottom of the page to find it. 
+Setting up Oopsy is a breeze! Just navigate to Oopsy's [latest release](https://github.com/electro-smith/oopsy/releases/latest) and download the `oopsy.zip` file. You may have to scroll down a bit to find it. 
 
 <img width="75%" src="https://github.com/electro-smith/DaisyWiki/blob/main/resources/oopsy_tut_releases.png">
 
