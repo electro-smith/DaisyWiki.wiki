@@ -2,7 +2,7 @@ When flashing programs over USB on Windows, it may occasionally be necessary to 
 
 You can use the free program Zadig to accomplish this process.
 
-- To begin, [download Zadig here.](https://github.com/lampii/VideoCaptureUtility/releases/download/42/zadig-2.7.rar) Use the most recent version.
+- To begin, [download Zadig here.](https://zadig.akeo.ie/) Use the most recent version.
 
 - Launch Zadig and put the Daisy into bootloader mode by holding the BOOT button down, and then pressing the RESET button.
 
