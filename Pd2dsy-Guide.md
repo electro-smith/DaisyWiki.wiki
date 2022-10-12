@@ -157,5 +157,5 @@ These tables describe what objects are available for each Daisy board and how th
 
 ## Next steps
 
-- You can find a detailed description of [pd2dsy and its options here](Pd2dsyInterface.md)
+- You can find a detailed description of [pd2dsy and its options here](https://github.com/electro-smith/DaisyWiki/wiki/Pd2dsy-Interface)
 - If you're breadboarding or building custom hardware, you'll need to look into [describing your hardware with JSON](Pd2dsyJson.md)
