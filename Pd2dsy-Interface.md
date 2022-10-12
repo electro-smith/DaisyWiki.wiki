@@ -1,5 +1,3 @@
-# Pd2dsy Interface
-
 ## Pd File
 
 You can select your Pd file using the `Pd File` browse button.
