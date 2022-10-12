@@ -158,5 +158,4 @@ These tables describe what objects are available for each Daisy board and how th
 ## Next steps
 
 - You can find a detailed description of [pd2dsy and its options here](Pd2dsyInterface.md)
-- A description of all the I/O for each Daisy board [can be found here](Pd2dsyComponentMapping.md)
 - If you're breadboarding or building custom hardware, you'll need to look into [describing your hardware with JSON](Pd2dsyJson.md)
