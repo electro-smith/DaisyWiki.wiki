@@ -33,7 +33,7 @@ In order to compile programs and flash them to the Daisy, you'll need to set up 
 
 pd2dsy comes zipped up in a folder. To run it, simply extract the contents where you want them and double click the program titled "pd2dsy" in the first folder. Once open, you can find all the examples in the `file > examples` menu. Selecting any of these will open a project with the pd file location and options pre-configured for the target board.
 
-<img src="https://github.com/electro-smith/WikiScratch/blob/main/resources/menu.png">
+<img src="https://github.com/electro-smith/DaisyWiki/blob/master/resources/pd2dsy_menu.png">
 
 Once you've selected a suitable example, you can flash the pd patch to your Daisy. To do so:
 
