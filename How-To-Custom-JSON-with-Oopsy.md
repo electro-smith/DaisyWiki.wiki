@@ -1,10 +1,9 @@
 If you have custom hardware based on the Daisy Seed or Daisy Patch SM, Oopsy provides a way to describe your hardware just like any of the included boards. The interface uses the [JSON format](https://en.wikipedia.org/wiki/JSON) with just a few fields to tell Oopsy what's what. You can find all of [Oopsy's board definitions here](https://github.com/CorvusPrudens/oopsy/tree/sensors_update/source) if you'd like more examples beyond this how to.
 
-This is work-in-progress, so it's not yet available on the master branch (or fork) of Oopsy. For testing, you should check out [this PR](https://github.com/electro-smith/oopsy/pull/69). With the github CLI tool, you can quickly and easily check it out with:
+This is work-in-progress, so it's not yet available on the master branch (or fork) of Oopsy. For testing, you should check out the `dev` branch using `git` in your terminal:
 ~~~
-gh pr checkout 69
+git checkout dev
 ~~~
-Otherwise, you'll probably want to [download this fork](https://github.com/CorvusPrudens/oopsy) and check out the `sensors_update` branch.
 
 ## Critical Fields
 
