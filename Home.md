@@ -59,7 +59,7 @@ The onboard LED on your Daisy Seed should now be blinking!
 
 - [DaisyDuino](https://github.com/electro-smith/DaisyDuino) is an Arduino library for the Daisy platform and provides a configurable audio callback, DSP library, and board support for Daisy hardware
 
-- [pd2dsy](https://github.com/electro-smith/pd2dsy) is a utility for converting Vanilla Pure Data patches to firmware that can run on the Daisy.
+- [pd2dsy](https://github.com/electro-smith/DaisyWiki/wiki/Pd2dsy-Guide) is a utility for converting Vanilla Pure Data patches to firmware that can run on the Daisy.
 
 - [Oopsy](https://github.com/electro-smith/DaisyWiki/wiki/1e.-Getting-Started-With-Oopsy-(Gen~-Integration)) is a Max package that allows for exporting and running gen~ patches on the Daisy.
 
