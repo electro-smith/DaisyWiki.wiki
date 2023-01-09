@@ -37,6 +37,7 @@ The `<Target Board>` option can be any of the following:
 
  - [field](https://www.electro-smith.com/daisy/field)
  - [patch](https://www.electro-smith.com/daisy/patch)
+ - [ patch_sm](https://www.electro-smith.com/daisy/patch-sm)
  - [petal](https://www.electro-smith.com/daisy/petal)
  - [pod](https://www.electro-smith.com/daisy/pod)
  - [seed](https://www.electro-smith.com/daisy/daisy)
