@@ -23,12 +23,12 @@ helper.py is a python script from DaisyExamples that can be used for several hel
 
 To create a brand new project containing a Makefile, compilable source file, and debug resources for VisualStudio using VisualGDB, and for VS Code using Cortex Debug:
 
-- Open a terminal window. On macOS this is terminal. On Windows this is git bash (installed in the Getting Started guide).
+- Open a terminal window. On macOS, this is terminal. On Windows, this is git bash (installed in the Getting Started guide).
 - Move into your DaisyExamples folder with `cd <DaisyExamples location>`
   - For example if DaisyExamples is located at `C:\\Users\ES\Documents\DaisyExamples`,  
   run `cd  /c/Users/ES/Documents/DaisyExamples`.
 - Next run the helper script for the board you want to target. `./helper.py create MyProjects/<Project Name> --board <Target Board>`
-  - For example if we are creating a project called MyProj for the Daisy Patch, we would  
+  - For example, if we are creating a project called MyProj for the Daisy Patch, we would  
   run `./helper.py create MyProjects/MyProj --board patch`
   
 <img width=85% src="https://github.com/electro-smith/WikiScratch/blob/main/resources/helper.png">  
@@ -47,6 +47,10 @@ To see a full list of available board targets, enter the following command:
 ```
 ./helper.py -h
 ```
+
+**macOS troubleshooting:** 
+- Mac users may see `Permission denied` in the console when trying to run the helper script. A solution to this is to first run `chmod +x helper.py`
+- Another error that may appear is `ImportError: No module named pathlib`. A solution is to add "python3" in front of the command, so you will need to run `python3 ./helper.py create MyProjects/<Project Name> --board <Target Board>` 
 
 ## 4. Compiling
 - Open your project in VS Code.
