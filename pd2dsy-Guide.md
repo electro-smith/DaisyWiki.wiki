@@ -10,6 +10,8 @@
 - [Running an example](#running-an-example)
 - [Next steps](#next_steps)
 
+### **Follow along with the [video guide](https://www.youtube.com/watch?v=HwMpIXqVEKk)!**
+
 ## Get Pd up and running
 
 You won't get very far if you don't have Pd set up! The Pure Data site has [installers for the major OSes](https://puredata.info/downloads/pure-data), so it should be easy to get up and running if you don't have it already. You don't actually need Pd to convert patches, but you won't be able to edit them without it.
@@ -31,7 +33,7 @@ In order to compile programs and flash them to the Daisy, you'll need to set up 
 
 ## Running an example
 
-pd2dsy comes zipped up in a folder. To run it, simply extract the contents where you want them and double click the program titled "pd2dsy" in the first folder. Once open, you can find all the examples in the `file > examples` menu. Selecting any of these will open a project with the pd file location and options pre-configured for the target board.
+pd2dsy comes zipped up in a folder. To run it, simply extract the contents where you want them and double click the program titled "pd2dsy_gui" in the "data" folder. Once open, you can find all the examples in the `file > examples` menu. Selecting any of these will open a project with the pd file location and options pre-configured for the target board.
 
 <img src="https://github.com/electro-smith/DaisyWiki/blob/master/resources/pd2dsy_menu.png">
 
@@ -152,6 +154,22 @@ These tables describe what objects are available for each Daisy board and how th
 | led_key_a1 ... led_key_a8 | --- | LED | --- | [See JSON](https://github.com/electro-smith/json2daisy/blob/main/src/json2daisy/resources/petal.json) |
 | led_key_b1 ... led_key_b8 | --- | LED | --- | [See JSON](https://github.com/electro-smith/json2daisy/blob/main/src/json2daisy/resources/petal.json) |
 | led_knob_1 ... led_knob_8 | --- | LED | --- | [See JSON](https://github.com/electro-smith/json2daisy/blob/main/src/json2daisy/resources/petal.json) |
+
+--------------------
+## Troubleshooting
+
+- For Mac users, you may see an error that libusb is missing. 
+In order to install it through homebrew, please run the following line in the terminal:
+
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
+
+Then, please wait for the download to finish.
+Finally, run the following line in the terminal to complete the installation: 
+
+`brew install libusb`
+
+- Also on Mac, you may see security messages when you try to open "pd2dsy_gui". The workaround is to select “Allow applications downloaded from 'Anywhere'” in the "Privacy & Security" section of "System Settings". 
+In recent Mac OS, this option was disabled, so here’s how to enable it. First, reopen Terminal. Then, run this line: `sudo spctl --master-disable`. Now, you should be able to select “Anywhere” on “Allow applications downloaded from”. It is highly recommended that you switch back to “App Store and identified developers” once you have pd2dsyGUI opened up.      
 
 --------------------
 
