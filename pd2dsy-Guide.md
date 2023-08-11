@@ -28,7 +28,7 @@ In order to compile programs and flash them to the Daisy, you'll need to set up 
 - macOS
   - [pd2dsy for macOS (intel)](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/pd2dsy_gui/pd2dsyGUI_macos_v3.zip)
   - [pd2dsy for macOS (M1/M2)](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/pd2dsy_gui/pd2dsyGUI_macos_v3-ARM.zip)
-- [pd2dsy for Windows](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/pd2dsy_gui/pd2dsyGUI_windows.zip)
+- [pd2dsy for Windows](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/pd2dsy_gui/pd2dsyGUI_windows_v2.zip)
 - [pd2dsy for Linux](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/pd2dsy_gui/pd2dsyGUI_linux.zip)
 
 ## Running an example
