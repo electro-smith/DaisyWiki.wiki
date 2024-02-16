@@ -71,8 +71,6 @@ The onboard LED on your Daisy Seed should now be blinking!
 
 - To start adding your own circuits to the Daisy, you can browse our [Seed example programs](https://github.com/electro-smith/DaisyExamples/tree/master/seed) which are each accompanied by a schematic, breadboard diagram, and Fritzing file. This is a great way to get started with basic circuit design such as audio IO, ADC inputs, using potentiometers, etc.
 
-- Check out our [Hardware GitHub repo](https://github.com/electro-smith/Hardware) for the Daisy Seed schematic, as well as reference designs for Eurorack modules, Guitar pedals, and our evaluation platforms. For each evaluation platform (Pod, Patch, Petal, Field) you will find a schematic PDF and EAGLE file located within the GitHub repo.
-
 - If you plan on designing your own PCB for the Daisy, you can find the EAGLE part in our [Electrosmith EAGLE Library](https://www.electro-smith.com/eagle-library)
 
 ### Community and Support
