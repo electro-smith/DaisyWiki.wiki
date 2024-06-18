@@ -35,6 +35,8 @@ Here's an example of a minimally viable JSON description with these fields:
 
 Just wire up a potentiometer to the Seed on a breadbord and you're off to the races!
 
+_Note: You may encounter a compiler error if you have a space in your `.json` file name._
+
 ## Additional fields
 
 ### Defines
