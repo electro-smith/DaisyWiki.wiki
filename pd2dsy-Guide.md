@@ -171,7 +171,7 @@ Finally, run the following line in the terminal to complete the installation:
 - Also on Mac, you may see security messages when you try to open "pd2dsy_gui". The workaround is to select “Allow applications downloaded from 'Anywhere'” in the "Privacy & Security" section of "System Settings". 
 In recent Mac OS, this option was disabled, so here’s how to enable it. First, reopen Terminal. Then, run this line: `sudo spctl --master-disable`. Now, you should be able to select “Anywhere” on “Allow applications downloaded from”. It is highly recommended that you switch back to “App Store and identified developers” once you have pd2dsyGUI opened up.   
 
-- If the LED on your Daisy Pod is white and you can't control the individual RGB brightness, please make sure that you do not have [s led1_white @hv_param] or [s led2_white @hv_param] in your patch. For example, if you have [s led1_white @hv_param] in the patch, you won't be able to adjust the brightness of the red with [s led1_red @hv_param]. Similar case applies to the Daisy Petal. 
+- If the LED on your Daisy Pod is white and you can't control the individual RGB brightness, please make sure that you do not have `[s led1_white @hv_param]` or `[s led2_white @hv_param]` in your patch. For example, if you have `[s led1_white @hv_param]` in the patch, you won't be able to adjust the brightness of the red with `[s led1_red @hv_param]`. Similar case applies to the Daisy Petal. 
 
 --------------------
 
