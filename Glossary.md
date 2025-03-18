@@ -1,3 +1,7 @@
+> :warning: Attention
+
+Please visit the [up-to-date version of this guide](https://daisy.audio/glossary/) on the new Daisy support site. This page is left for archival purpose.
+
 This wiki breaks down the terms used throughout the project to facilitate easy navigation and comprehension. 
 
 **Daisy** - Daisy refers to the overall product family of embedded sound computers and associated hardware. Generally the term Daisy can also be used for the computing board itself. The term Daisy is similar to the term Arduino. Arduino refers to the product family, but the Uno refers to a specific product. However if you say "an Arduino", it can be inferred that you are talking about one of the computing boards that they sell, and not a hat or add on which merely adds functionality to the core product.
